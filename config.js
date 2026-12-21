@@ -2,8 +2,15 @@
 export const PLAY_STEP = 2; // 1927〜2023年、約100年の幅に合わせた歩幅
 export const INTRO_HIGHLIGHT_NODE = 'TRANSFORMER_2017';
 export const LINEAGE_TYPES = ['系譜', '派生', '師弟']; // 系譜の道でたどる辺の種別
-export const CROSS_MAP_LINKS = {};
-export const CROSS_MAP_NAMES = {};
+export const CROSS_MAP_LINKS = {
+  'PERCEPTRON': { map: 'number-law-map', node: 'PERCEPTRON' },
+  'TURING': { map: 'number-law-map', node: 'TURING_MACHINE' },
+  'TURING_TEST_1950': { map: 'philosophy-map', node: 'MONO_TO_KOKORO' },
+};
+export const CROSS_MAP_NAMES = {
+  'number-law-map': { ja: '数と法則の関連地図', en: 'Map of Numbers and Laws' },
+  'philosophy-map': { ja: '思想と哲学の関連地図', en: 'Map of Philosophy' },
+};
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '影響'; // ガイド表示で文字色を落とす種別
 
