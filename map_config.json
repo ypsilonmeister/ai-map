@@ -1,0 +1,18 @@
+{
+ "default_group": "論文",
+ "field_en": {
+  "論文": "Papers",
+  "モデル": "Models",
+  "人物": "People",
+  "組織": "Organizations",
+  "概念・手法": "Concepts & Methods"
+ },
+ "field_to_group": {
+  "論文": "論文",
+  "モデル": "モデル",
+  "人物": "人物",
+  "組織": "組織",
+  "概念・手法": "概念・手法"
+ },
+ "step_mode": "rank"
+}

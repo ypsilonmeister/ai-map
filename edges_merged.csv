@@ -1,0 +1,265 @@
+始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
+MCCULLOCH_PITTS,PERCEPTRON,系譜,McCulloch-Pitts(1943)の数理ニューロンを重み学習付きに拡張（1957報告・1958論文）。,W-640,1958,確定,"Extended McCulloch-Pitts mathematical neuron with trainable weights (1957 report, 1958 paper)."
+HEBB_RULE,PERCEPTRON,影響,ヘッブ則(1949)のシナプス可塑性概念が学習則の着想源となった。,W-640,1958,確定,Hebbian synaptic plasticity inspired perceptron learning concepts.
+ROSENBLATT,PERCEPTRON,確立,ローゼンブラットがパーセプトロンを提案・論文公刊（1957報告・1958論文）。,W-640,1958,確定,"Rosenblatt proposed and published the perceptron (1957 report, 1958 paper)."
+PERCEPTRON,PERCEPTRON_LIMITS,影響,単層パーセプトロンの限界検証としてMinsky & Papert『Perceptrons』(1969)が刊行された。,W-640,1969,確定,Minsky and Papert analyzed single-layer perceptron limits in Perceptrons (1969).
+FUKUSHIMA,NEOCOGNITRON,確立,福島邦彦がネオコグニトロンを提案（1979年公表・1980年英文誌）。,W-640,1979,確定,"Kunihiko Fukushima introduced the Neocognitron (1979 JA, 1980 EN)."
+PERCEPTRON_LIMITS,BACKPROP_1986,影響,単層モデルの限界が、多層ネットワーク学習の文脈で引用・対比された（普及への因果は断定しない）。,W-640,1986,確定,Critique of single-layer limits motivated multilayer training via backpropagation.
+HINTON,BACKPROP_1986,確立,Rumelhart-Hinton-Williams(1986)が誤差逆伝播法を広く定着させた（先行研究1970年等あり）。,W-640,1986,確定,"Rumelhart, Hinton, and Williams popularized backpropagation (earlier origins around 1970)."
+HINTON,LECUN,師弟,ルカンがトロント大学ヒントン研究室でポスドクとして研究に従事。,W-640,1987,確定,Yann LeCun worked as a postdoctoral researcher under Geoffrey Hinton at Toronto.
+NEOCOGNITRON,LENET5,系譜,ネオコグニトロンの階層的畳み込み・プーリング構造をCNNへ継承（1989前身・1998 LeNet-5）。,W-640,1998,確定,"Inherited hierarchical convolution and pooling from the Neocognitron (LeNet-1 1989, LeNet-5 1998)."
+BACKPROP_1986,LENET5,可能にした,誤差逆伝播法により多層CNNの重み一括学習（End-to-End）が可能になった。,W-640,1998,確定,Backpropagation enabled end-to-end supervised training of multilayer CNNs.
+LECUN,LENET5,確立,ルカンらがLeNet-5論文(1998)で手書き数字認識向けCNNを確立。,W-640,1998,確定,LeCun et al. established LeNet-5 for handwritten digit recognition (1998).
+LENET5,ALEXNET,系譜,LeCun系CNNの広い系譜として。AlexNetの直接の引用はLeCunら1990年等の先行CNN。,W-640,2012,確定,Scaled LeNet-style CNN architecture onto GPUs for ImageNet.
+IMAGENET,ALEXNET,可能にした,ImageNetの大規模ラベル付き画像データが深層CNNの汎化性能を引き出した。,W-640,2012,確定,ImageNet's large-scale labeled dataset enabled deep CNN training at scale.
+HINTON,ALEXNET,確立,"AlexNet（Krizhevsky, Sutskever, Hinton 2012）の共同著者。",W-640,2012,確定,Hinton co-authored and advised the AlexNet paper at Toronto.
+UNIV_TORONTO,ALEXNET,確立,トロント大学の研究チームがAlexNetを発表しILSVRC 2012で優勝。,W-640,2012,確定,University of Toronto researchers developed and entered AlexNet in ILSVRC 2012.
+ALEXNET,VGGNET,系譜,AlexNet以降の大規模CNN設計を3×3小フィルタの深層化へ発展させた。,W-640,2014,確定,Advanced AlexNet-era CNNs by stacking deeper 3x3 convolutional layers.
+ALEXNET,RESNET,影響,ResNetはAlexNetを先行研究として挙げるが、具体的な比較設計はVGG流のplain network。,W-640,2015,確定,Continued the ILSVRC deep CNN lineage toward extreme depth.
+VGGNET,RESNET,影響,VGG流のplain networkを比較基準に、shortcut（残差結合）を追加した。,W-640,2015,確定,"Derived from VGG-style 3x3 stacks by adding residual skip connections (2015 arXiv, 2016 CVPR)."
+MICROSOFT_RESEARCH_ASIA,RESNET,確立,Microsoft Research Asia（Heら）がResNetを発表（2015 arXiv・2016 CVPR）。,W-640,2015,確定,"Microsoft Research Asia (He et al.) published ResNet (2015 arXiv, 2016 CVPR)."
+IMAGENET,VIT,可能にした,事前学習（ImageNet-21k等）と評価（ImageNet-1k）の基盤。ViT最大規模の比較ではJFT-300Mを使用。,W-640,2020,確定,Large-scale pretraining and ImageNet evaluation enabled ViT to surpass CNNs.
+GOOGLE_BRAIN,VIT,確立,Google Research（Brain Team）のDosovitskiyらがViTを発表（2020 arXiv・2021 ICLR）。,W-640,2020,確定,"Google Research (Brain Team) introduced ViT (2020 arXiv, 2021 ICLR)."
+ELMAN_1990,MIKOLOV_RNNLM_2010,影響,MikolovらがElman型の単純再帰網を構成の出発点として引用。,W-641,2010,確定,Mikolov et al. cite Elman's simple recurrent network as an architectural starting point.
+BENGIO,BENGIO_NNLM_2003,確立,2003年版の共同著者。単独発明ではない。,W-641,2003,確定,Bengio coauthored the 2003 journal paper.
+BENGIO_NNLM_2003,MIKOLOV_RNNLM_2010,影響,先行する固定文脈のニューラル言語モデルとして明示比較。,W-641,2010,確定,The recurrent LM paper explicitly compares the earlier fixed-context neural LM.
+LSTM_1997,SEQ2SEQ_2014,可能にした,入力と出力の両側に多層LSTMを採用した。,W-641,2014,確定,The encoder and decoder both use stacked LSTMs.
+SEQ2SEQ_2014,BAHDANAU_ATTN_2014,影響,Bahdanauら初稿がSutskeverらの同時期のエンコーダー／デコーダー研究を参照。arXivの公開順は逆。 同時期のChoらのRNN Encoder-Decoderが主な比較対象。,W-641,2014,確定,Bahdanau et al. cite contemporaneous encoder-decoder work by Sutskever et al.; their preprint went online first.
+BENGIO,BAHDANAU_ATTN_2014,確立,翻訳用のソフトアラインメントを提案した論文の共同著者。,W-641,2014,確定,Bengio coauthored the paper proposing soft alignment for translation.
+BAHDANAU_ATTN_2014,TRANSFORMER_2017,影響,Transformer論文は先行の加法的Attentionを参照し、スケールド内積を採用。,W-641,2017,確定,The Transformer paper discusses additive attention and uses scaled dot-product attention.
+VASWANI,TRANSFORMER_2017,確立,論文の8共同著者の1人。,W-641,2017,確定,Vaswani was one of the eight paper coauthors.
+GOOGLE_AI,TRANSFORMER_2017,確立,論文表紙にGoogle Brain／Research所属が明記。全員を同一所属とはしない。,W-641,2017,確定,The paper lists Google Brain and Google Research affiliations among its authors.
+TRANSFORMER_2017,BERT_2018,派生,Transformerエンコーダーを双方向の事前学習に用いる。,W-641,2018,確定,BERT uses the Transformer encoder for bidirectional pretraining.
+GOOGLE_AI,BERT_2018,確立,Googleの研究チームが事前学習済みモデルとコードを公開。,W-641,2018,確定,Google's research team released the pretrained models and code.
+TRANSFORMER_2017,GPT_2018,派生,Transformerのデコーダー型の構成を左から右の予測に用いる。,W-641,2018,確定,GPT uses a decoder-style Transformer for left-to-right prediction.
+GPT_2018,BERT_2018,影響,BERT論文がGPTを先行する事前学習法として扱う。重みの継承ではない。,W-641,2018,確定,"BERT discusses GPT as prior pretraining work, not as inherited weights."
+OPENAI,GPT_2018,確立,コードと事前学習済みモデルを公式発表で公開。,W-641,2018,確定,OpenAI released code and a pretrained model in its original announcement.
+GPT_2018,GPT2_2019,系譜,先行GPTを大規模化したモデル。,W-641,2019,確定,GPT-2 scales up the earlier GPT approach.
+GPT2_2019,GPT3_2020,系譜,GPT-3論文§2.1はGPT-2の基本設計を継承し、一部の注意パターンを変更。,W-641,2020,確定,GPT-3 retains the GPT-2 architecture with changes to attention patterns.
+KAPLAN_SCALING_2020,GPT3_2020,影響,GPT-3論文は規模や計算配分の選定で事前のスケーリング研究を参照。,W-641,2020,確定,The GPT-3 paper credits prior scaling work in choosing model size and compute allocation.
+HUMAN_PREF_2017,RLHF,可能にした,人の比較選好から報酬を学習する深層RLの代表的実証（手法全体の初出ではない。先行例に preference-based RL 等）。,W-641,2017,確定,"A landmark deep-RL demonstration using comparison-based rewards, not the origin of the entire field."
+HUMAN_PREF_2017,INSTRUCTGPT_2022,影響,InstructGPT論文が比較選好を使う先行研究として参照。,W-641,2022,確定,The InstructGPT paper cites this earlier use of human preference comparisons.
+GPT3_2020,INSTRUCTGPT_2022,派生,GPT-3を初期モデルにし、実演と比較選好で調整。,W-641,2022,確定,InstructGPT starts from GPT-3 and fine-tunes it with demonstrations and comparisons.
+RLHF,INSTRUCTGPT_2022,可能にした,比較評価で学んだ報酬を使う強化学習が、指示追従調整の一段階。,W-641,2022,確定,Reinforcement learning with a comparison-trained reward is one stage of instruction tuning.
+INSTRUCTGPT_2022,CHATGPT_2022,影響,兄弟モデル。公式説明は兄弟モデルとし、類似の方法を対話データ向けに変更したと記す。,W-641,2022,確定,OpenAI calls them sibling models and describes adapting similar methods to dialogue data.
+RLHF,CHATGPT_2022,可能にした,対話候補への比較評価を用いて対話モデルを調整。,W-641,2022,確定,Comparisons of dialogue responses supported tuning the dialogue model.
+OPENAI,CHATGPT_2022,確立,初代対話モデルを研究プレビューとして公開した。,W-641,2022,確定,OpenAI introduced the original dialogue model as a research preview.
+GOODFELLOW,GAN_PAPER,確立,「Generative Adversarial Nets」（2014年）の筆頭著者,W-642,2014,確定,Lead author of 'Generative Adversarial Nets' (2014)
+BENGIO,GOODFELLOW,師弟,モントリオール大学でグッドフェローの博士課程を指導した（クールヴィルと共同、学位は2014年）,W-642,2014,確定,Supervised Goodfellow's PhD at the Université de Montréal with Courville (degree 2014)
+GAN_PAPER,LATENT_DIFFUSION,影響,潜在空間をつくる自己符号化器の学習に、敵対的な損失（パッチ単位の識別器）を使った,W-642,2021,確定,"The autoencoder that builds the latent space was trained with an adversarial, patch-based discriminator loss"
+VAE_PAPER,LATENT_DIFFUSION,影響,画像を潜在空間へ圧縮する自己符号化器を使い、その一方式は VAE と同じ KL 正則化をかけた,W-642,2021,確定,"It compresses images with an autoencoder, one variant of which uses the same KL regularization as a VAE"
+VAE_PAPER,DDPM,影響,DDPM は変分下界の最大化として学習を定式化しており、VAE と同じ変分推論の枠組みに立つ,W-642,2020,確定,"DDPM frames training as maximizing a variational bound, the same variational-inference framework as VAEs"
+DIFFUSION_2015,DDPM,系譜,2015年の拡散確率モデルを、ノイズ予測という簡単な目的関数に整理し直した,W-642,2020,確定,It recast the 2015 diffusion probabilistic model with a simple noise-prediction objective
+DDPM,LATENT_DIFFUSION,派生,拡散の過程を画素空間から自己符号化器の潜在空間へ移した,W-642,2021,確定,It moved the diffusion process from pixel space into an autoencoder's latent space
+SUTTON,TD_LEARNING,確立,「Learning to predict by the methods of temporal differences」（1988年）,W-642,1988,確定,'Learning to predict by the methods of temporal differences' (1988)
+TD_LEARNING,Q_LEARNING,系譜,Q学習は、TD学習の考えを行動の価値に当てはめた方策オフの制御手法として位置づけられる,W-642,1989,確定,Q-learning is placed as an off-policy control method that applies the TD idea to action values
+SUTTON,POLICY_GRADIENT,確立,方策勾配定理（Sutton ら、2000年）で関数近似のもとでの方策勾配を定式化した。手法自体は Williams の REINFORCE（1992年）が先行,W-642,2000,確定,"The policy gradient theorem (Sutton et al., 2000) formalized policy gradients with function approximation; Williams's REINFORCE (1992) came first"
+SUTTON,SILVER,師弟,アルバータ大学でシルバーの博士課程を指導した（学位は2009年）,W-642,2009,確定,Supervised Silver's PhD at the University of Alberta (degree 2009)
+Q_LEARNING,DQN,派生,Q学習の価値関数を深層ニューラルネットで近似し、経験再生で学習を安定させた,W-642,2013,確定,It approximated the Q-learning value function with a deep neural network and stabilized training with experience replay
+DEEPMIND,DQN,確立,Mnih ら（DeepMind）「Playing Atari with Deep Reinforcement Learning」（2013年）,W-642,2013,確定,"Mnih et al. (DeepMind), 'Playing Atari with Deep Reinforcement Learning' (2013)"
+DEEPMIND,ALPHAGO,確立,"Silver ら（DeepMind）「Mastering the game of Go with deep neural networks and tree search」（Nature, 2016年）",W-642,2016,確定,"Silver et al. (DeepMind), 'Mastering the game of Go with deep neural networks and tree search' (Nature, 2016)"
+SILVER,ALPHAGO,確立,AlphaGo の開発を率い、Nature 論文（2016年）の筆頭著者,W-642,2016,確定,Led AlphaGo's development and was first author of the Nature paper (2016)
+MCTS,ALPHAGO,可能にした,方策ネットワークと価値ネットワークの出力をモンテカルロ木探索に組み込んで手を選んだ,W-642,2016,確定,It chose moves by feeding the policy and value networks into Monte Carlo tree search
+POLICY_GRADIENT,ALPHAGO,可能にした,方策ネットワークを自己対局の方策勾配による強化学習で鍛えた,W-642,2016,確定,Its policy network was refined by policy-gradient reinforcement learning through self-play
+ALPHAGO,ALPHAGO_ZERO,系譜,人間の棋譜による事前学習をやめ、方策と価値を1つのネットワークにまとめて自己対局だけで学習した,W-642,2017,確定,"It dropped pretraining on human games, merged policy and value into one network, and learned from self-play alone"
+SILVER,ALPHAGO_ZERO,確立,"「Mastering the game of Go without human knowledge」（Nature, 2017年）の筆頭著者",W-642,2017,確定,"First author of 'Mastering the game of Go without human knowledge' (Nature, 2017)"
+POLICY_GRADIENT,TRPO,系譜,方策勾配の更新幅を信頼領域で制約し、学習を安定させた,W-642,2015,確定,It constrained policy gradient updates within a trust region to stabilize learning
+TRPO,PPO,派生,TRPO の制約を、目的関数の切り詰め（クリッピング）という一次の計算で近似した,W-642,2017,確定,It approximated TRPO's constraint with a first-order clipped objective
+OPENAI,PPO,確立,Schulman ら（OpenAI）「Proximal Policy Optimization Algorithms」（2017年）,W-642,2017,確定,"Schulman et al. (OpenAI), 'Proximal Policy Optimization Algorithms' (2017)"
+OPENAI,GPT3_2020,確立,GPT-3を開発し、論文とAPI提供を発表した組織。,W-641,2020,確定,OpenAI developed GPT-3 and announced the paper and API access.
+ALEXNET,RCNN_2013,可能にした,R-CNNが領域提案の特徴抽出器としてAlexNetを用いた（arXiv:1311.2524）。,W-654,2013,確定,R-CNN used AlexNet as its region feature extractor (arXiv:1311.2524).
+RCNN_2013,FAST_RCNN_2015,派生,各候補領域を個別に通す処理を1回の特徴マップとRoIプーリングへ統合（arXiv:1504.08083）。,W-654,2015,確定,Fast R-CNN unified per-region passes via RoI pooling (arXiv:1504.08083).
+FAST_RCNN_2015,FASTER_RCNN_2015,派生,外部の領域提案を学習可能なRPNに置換（arXiv:1506.01497）。,W-654,2015,確定,Faster R-CNN replaced external proposals with a learned RPN (arXiv:1506.01497).
+RCNN_2013,OBJECT_DETECTION,確立,深層CNNを用いた現代的物体検出パラダイムを確立。,W-654,2013,確定,Established the modern deep CNN object detection paradigm.
+OBJECT_DETECTION,YOLO_2015,派生,2段階検出に対し画像全体から単一回帰する1段階検出を提案（arXiv:1506.02640）。,W-654,2015,確定,Proposed single-stage regression detection as an alternative to two-stage pipelines.
+VGGNET,SSD_2015,可能にした,SSDはベースネットワークにVGG-16の畳み込み特徴マップを使用（arXiv:1512.02325）。,W-654,2015,確定,SSD built multi-scale detection heads on VGG-16 backbone features.
+YOLO_2015,SSD_2015,影響,高速1段階検出という設計方針を複数スケール特徴マップへ拡張。,W-654,2015,確定,Extended the real-time single-stage detection design to multi-scale feature maps.
+VGGNET,FCN_2014,可能にした,FCNはVGG等の分類CNNを完全畳み込み化して画素予測へ変換（arXiv:1411.4038）。,W-654,2014,確定,FCN converted classification CNNs including VGG into fully convolutional predictors.
+FCN_2014,SEMANTIC_SEG,確立,End-to-Endの深層セマンティックセグメンテーションを確立。,W-654,2014,確定,Established end-to-end deep semantic segmentation.
+FCN_2014,UNET_2015,系譜,FCNのエンコーダ・デコーダ発想に対称的スキップ結合を追加（arXiv:1505.04597）。,W-654,2015,確定,U-Net expanded FCN with a symmetric U-shaped path and skip connections.
+FCN_2014,DEEPLAB_2014,系譜,畳み込みによる密な予測を拡張畳み込みと解像度維持へ発展。,W-654,2014,確定,DeepLab extended dense CNN prediction with atrous convolutions.
+FASTER_RCNN_2015,MASK_RCNN_2017,派生,Faster R-CNNにRoIAlignとマスク予測分岐を追加（arXiv:1703.06870）。,W-654,2017,確定,Mask R-CNN added a mask branch and RoIAlign to Faster R-CNN.
+RESNET,MASK_RCNN_2017,可能にした,ResNet-FPNバックボーンがMask R-CNNの高精度インスタンス分割を支えた。,W-654,2017,確定,ResNet-FPN backbone enabled high-accuracy Mask R-CNN segmentation.
+COCO_2014,MASK_RCNN_2017,可能にした,MS COCOのインスタンス分割注釈が評価・学習基盤となった（arXiv:1405.0312）。,W-654,2017,確定,MS COCO instance annotations served as the core training and evaluation benchmark.
+COCO_2014,FASTER_RCNN_2015,可能にした,大規模物体検出評価ベンチマークとしてFaster R-CNN等の比較を牽引。,W-654,2015,確定,MS COCO benchmarked two-stage object detectors including Faster R-CNN.
+ALEXNET,GOOGLENET_2014,系譜,ILSVRC向け大規模CNNの系譜上でInceptionモジュールにより深層・軽量化（arXiv:1409.4842）。,W-654,2014,確定,Continued ILSVRC CNN evolution with multi-branch Inception modules.
+RESNET,DENSENET_2016,影響,残差結合の特徴再利用・勾配流改善を全層密結合へ拡張（arXiv:1608.06993）。,W-654,2016,確定,Generalized ResNet skip connections to dense inter-layer concatenation.
+GOOGLENET_2014,EFFICIENTNET_2019,影響,計算効率重視のCNN設計思想を複合スケーリング則へ発展（arXiv:1905.11946）。,W-654,2019,確定,Built on efficiency-oriented CNN design with compound scaling.
+VIT,SWIN_2021,派生,ViTの大域注意を局所シフトウィンドウの階層構造へ変更（arXiv:2103.14030）。,W-654,2021,確定,Adapted ViT into a hierarchical backbone using shifted local windows.
+SWIN_2021,OBJECT_DETECTION,影響,階層的視覚Transformerとして物体検出・分割の汎用バックボーンに普及。,W-654,2021,確定,Served as a general-purpose hierarchical backbone for object detection.
+FEI_FEI_LI,IMAGENET,確立,李飛飛がImageNet構築プロジェクトを立ち上げ・主導。,W-654,2009,確定,Fei-Fei Li founded and led the ImageNet dataset project.
+KRIZHEVSKY,ALEXNET,確立,AlexNetの筆頭著者としてGPU学習CNNを設計・実装。,W-654,2012,確定,First author who designed and implemented AlexNet on GPUs.
+SUTSKEVER,ALEXNET,確立,AlexNetの共著者として開発に参画。,W-654,2012,確定,Co-author of the landmark AlexNet paper.
+SUTSKEVER,SEQ2SEQ_2014,確立,Googleでseq2seq論文を筆頭著者として発表。,W-654,2014,確定,First author of the seq2seq paper at Google.
+KAIMING_HE,RESNET,確立,MSRAでResNetを筆頭著者として開発。,W-654,2015,確定,First author of ResNet at Microsoft Research Asia.
+KAIMING_HE,MASK_RCNN_2017,確立,FAIRでMask R-CNNを筆頭著者として発表。,W-654,2017,確定,First author of Mask R-CNN.
+TURING,TURING_TEST_1950,確立,チューリングが論文「計算機械と知能」(1950)で模倣ゲームを提案。,W-655,1950,確定,Turing proposed the imitation game in Mind (1950).
+TURING_TEST_1950,DARTMOUTH_1956,影響,機械知能という問いが1956年ダートマス会議の理論的土台となった。,W-655,1956,確定,Provided conceptual grounding for the 1956 Dartmouth workshop.
+DARTMOUTH_1956,SYMBOLIC_AI,確立,ダートマス会議を起点に記号・論理操作中心のAI研究が本格化。,W-655,1956,確定,Launched symbolic AI research following the Dartmouth workshop.
+SYMBOLIC_AI,EXPERT_SYSTEM,派生,記号的推論を実用知識ベース（IF-THENルール）へ応用。,W-655,1972,推定,Applied symbolic inference to practical rule-based expert systems.
+HOPFIELD,HOPFIELD_1982,確立,ホップフィールドがPNAS 1982論文でエネルギー関数に基づく連想記憶ネットを提示。,W-655,1982,確定,Hopfield published the associative memory network in PNAS (1982).
+HOPFIELD_1982,BOLTZMANN_MACHINE_1985,影響,エネルギーベースモデルの枠組みを確率的サンプリングへ拡張。,W-655,1985,確定,Extended energy-based modeling with stochastic units and simulated annealing.
+HINTON,BOLTZMANN_MACHINE_1985,確立,ヒントンとセジノウスキーらがボルツマンマシンを提案。,W-655,1985,確定,Hinton and Sejnowski co-developed the Boltzmann machine.
+BOLTZMANN_MACHINE_1985,DEEP_AUTOENCODER_2006,可能にした,制限ボルツマンマシンによる層別事前学習が深層オートエンコーダの学習を可能にした。,W-655,2006,確定,RBM layer-wise pretraining enabled deep autoencoder optimization (Science 2006).
+HINTON,DEEP_AUTOENCODER_2006,確立,Hinton & Salakhutdinov (Science 2006) が深層次元削減を示し深層学習再興の契機に。,W-655,2006,確定,Hinton and Salakhutdinov published the 2006 Science paper.
+BACKPROP_1986,DEEP_AUTOENCODER_2006,可能にした,事前学習後の微調整（fine-tuning）を誤差逆伝播法で実行。,W-655,2006,確定,Backpropagation fine-tuned the pretrained deep autoencoder weights.
+VAPNIK,SVM_1995,確立,ヴァプニクとコルテスがソフトマージンSVMを定式化（1995）。,W-655,1995,確定,Cortes and Vapnik introduced soft-margin SVM (1995).
+SVM_1995,IMAGENET,影響,深層学習普及前はSVM等の特徴分類器が画像認識の主力ベースラインだった。,W-655,2009,確定,SVM served as a primary baseline classifier before the 2012 deep learning shift.
+RANDOM_FOREST_2001,XGBOOST_2016,影響,表形式データ向け決定木アンサンブル競争の中で勾配ブースティング実装が発展。,W-655,2016,確定,"Tree-ensemble benchmarks motivated regularized, scalable boosting systems."
+GRADIENT_BOOSTING_2001,XGBOOST_2016,派生,勾配ブースティングに二次近似・正則化・並列化を導入（arXiv:1603.02754）。,W-655,2016,確定,XGBoost implemented regularized scalable gradient tree boosting.
+HINTON,DROPOUT_2014,確立,"ヒントン研究室（Srivastava, Hintonら）がJMLR 2014でDropoutを確立。",W-655,2014,確定,"Srivastava, Hinton et al. established Dropout in JMLR (2014)."
+DROPOUT_2014,ALEXNET,影響,AlexNet（2012論文）の過学習対策としてDropoutが採用され広く普及（論文公刊2014）。,W-655,2014,確定,Dropout prevented overfitting in AlexNet and became a standard regularizer.
+BATCH_NORM_2015,RESNET,可能にした,バッチ正規化により超深層ネットワークの学習収束が安定した（arXiv:1502.03167）。,W-655,2015,確定,Batch normalization stabilized training of very deep networks like ResNet.
+STOCHASTIC_GD,BACKPROP_1986,可能にした,誤差逆伝播で得た勾配を用いた重み更新の基本最適化法としてSGDが使われた。,W-655,1986,確定,SGD performed parameter updates using gradients computed by backpropagation.
+STOCHASTIC_GD,ADAM_2014,系譜,SGDとモーメンタム・適応学習率の流れからAdamが誕生（arXiv:1412.6980）。,W-655,2014,確定,Adam extended SGD with adaptive first- and second-moment estimates.
+ADAM_2014,TRANSFORMER_2017,可能にした,Transformer等の大規模モデル学習の標準オプティマイザとしてAdamが採用された。,W-655,2017,確定,Adam became the default optimizer for training Transformers.
+RELU,ALEXNET,可能にした,ReLU活性化関数により深いCNNの学習が大幅に高速化した。,W-655,2012,確定,ReLU dramatically accelerated training of deep CNNs such as AlexNet.
+HINTON,RELU,確立,Nair & Hinton (ICML 2010) が深層ネット向けReLUの有効性を確立。,W-655,2010,確定,Nair and Hinton popularized ReLU for deep networks (ICML 2010).
+MNIST_1998,LENET5,可能にした,MNISTがLeNet-5以降の手書き数字認識・初期深層学習の標準評価基盤となった。,W-655,1998,確定,MNIST served as the canonical benchmark for LeNet-5 and deep learning.
+BACKPROP_1986,DROPOUT_2014,影響,多層逆伝播学習の過学習問題を解決するための正則化として発展。,W-655,2014,確定,Developed to regularize large multilayer networks trained with backpropagation.
+DEEP_AUTOENCODER_2006,VAE_PAPER,影響,自己符号化器の低次元表現学習を確率的変分推論へ拡張。,W-655,2013,確定,VAEs extended autoencoder representation learning into probabilistic variational inference.
+MIKOLOV,MIKOLOV_RNNLM_2010,確立,Mikolovらが音声認識も用いてRNN言語モデルを報告した（ISCA 2010）。,W-656,2010,確定,Mikolov and colleagues reported and evaluated this recurrent language model.
+MIKOLOV,WORD2VEC_2013,確立,MikolovはChen・Corrado・DeanとCBOWとSkip-gramを提案した。,W-656,2013,確定,"Mikolov coauthored the CBOW and skip-gram paper with Chen, Corrado and Dean."
+WORD2VEC_2013,NEG_SAMPLING_SG_2013,派生,続報が元のSkip-gramに負例サンプリングの学習目的を導入。,W-656,2013,確定,The follow-up introduced a negative-sampling objective for skip-gram.
+PENNINGTON,GLOVE_2014,確立,Pennington・Socher・Manningが共著でGloVeを提案。,W-656,2014,確定,Pennington coauthored GloVe with Socher and Manning.
+GLOVE_2014,ELMO_2018,影響,ELMo論文はGloVeと文脈依存性を対比し、質問応答の課題モデルではGloVeも併用。ELMo本体の初期値ではない。,W-656,2018,確定,"ELMo contrasted its contextual representations with GloVe and used GloVe in the downstream QA system, not to initialize ELMo itself."
+LSTM_1997,ELMO_2018,可能にした,ELMoは順・逆方向の多層LSTM言語モデルの内部状態を使用。,W-656,2018,確定,ELMo drew its contextual features from stacked forward and backward LSTM language models.
+ELMO_2018,BERT_2018,影響,BERTはELMoの左右別々の表現と、自らの全層で同時に左右を見る表現を明示的に比較。,W-656,2018,確定,BERT explicitly contrasted its jointly bidirectional representations with ELMo's separate directional states.
+BENGIO,CHO_ENCDEC_2014,確立,BengioはChoらのRNN Encoder–Decoder論文の共著者。,W-656,2014,確定,Bengio coauthored the RNN encoder–decoder paper.
+CHO_ENCDEC_2014,GRU_2014,確立,同論文§2.3で更新ゲート・リセットゲートを備える隠れユニットを設計。,W-656,2014,確定,Section 2.3 presents the hidden unit with update and reset gates.
+CHO_ENCDEC_2014,BAHDANAU_ATTN_2014,派生,Bahdanauらは固定長の文表現を制約と捉え、訳語ごとに異なる入力位置を重み付け。,W-656,2014,確定,Bahdanau et al. addressed a fixed-length bottleneck by weighting source positions for each target word.
+BPE_NMT_2015,SENTENCEPIECE_2018,影響,SentencePieceはSennrichらのBPEを明記し、分割法の一つに実装。unigramも別に選べる。,W-656,2018,確定,SentencePiece implemented the cited BPE method as one supported segmenter alongside its unigram option.
+SENTENCEPIECE_2018,T5_2019,可能にした,"T5の実験はSentencePieceで入出力共通の32,000語彙を作成。BPE採用という主張ではない。",W-656,2019,確定,"T5 used SentencePiece for a shared 32,000-piece vocabulary; this does not identify the segmentation algorithm as BPE."
+TRANSFORMER_2017,T5_2019,派生,T5は原型のエンコーダー・デコーダー構成を基に相対位置表現などを変更。,W-656,2019,確定,"T5 adapted the original encoder–decoder Transformer, including changes to positional representation."
+SPARSE_MOE_2017,GSHARD_2020,系譜,GShardは先行する疎ゲートMoEを踏まえ、上位2専門家のルーティングを多言語Transformerに実装。,W-656,2020,確定,GShard built on sparsely gated MoE with top-two expert routing for multilingual translation.
+SPARSE_MOE_2017,SWITCH_TRANSFORMER_2021,派生,Shazeer et al. (2017) の「k>1 の専門家へのルーティングが必要」という推測に対し、各トークンを1専門家へ送る単純化で品質が保てることを示した。,W-656,2021,確定,"Against Shazeer et al. (2017), who argued routing to k>1 experts was needed, Switch showed top-1 routing preserves quality."
+T5_2019,SWITCH_TRANSFORMER_2021,派生,T5を密な基準とし、フィードフォワード層を選択的に疎なSwitch層へ置換。,W-656,2021,確定,Switch replaced selected feed-forward layers in a T5-style baseline with sparsely activated expert layers.
+KAPLAN_SCALING_2020,CHINCHILLA_2022,影響,Hoffmannらは固定計算量での最適な規模・データ配分を再推定し、Kaplanらと異なる配分を報告。,W-656,2022,確定,"Hoffmann et al. revisited the allocation of fixed compute between model size and tokens, obtaining a different optimum."
+GOPHER_2021,CHINCHILLA_2022,影響,Gopherとほぼ同じ計算量で70BのChinchillaをより多くのトークンで学習し比較。重みの継承ではない。,W-656,2022,確定,"Gopher supplied a matched-compute comparison for the 70B Chinchilla model, not its initial weights."
+HUMAN_PREF_2017,ZIEGLER_PREF_2019,系譜,Christianoらに従って出力間の人間比較を報酬信号へ変換し、文章生成へ適用。,W-656,2019,確定,"Following Christiano et al., Ziegler et al. turned comparative judgments into a reward signal, now for language generation."
+GPT2_2019,ZIEGLER_PREF_2019,可能にした,ZieglerらはGPT-2の774Mモデルを初期方策として調整。,W-656,2019,確定,Ziegler et al. fine-tuned a 774M GPT-2 language model.
+ZIEGLER_PREF_2019,STIENNON_SUMMARY_2020,系譜,後続研究は言語生成への選好学習を要約に絞り、データ・モデルを拡大して検証。,W-656,2020,確定,The follow-up scaled preference learning for summarization and tested the resulting summaries with human judgments.
+STIENNON_SUMMARY_2020,INSTRUCTGPT_2022,系譜,InstructGPTは先行要約研究の比較報酬モデルとPPOによる調整手順を複数の指示課題へ展開。,W-656,2022,確定,InstructGPT followed the summary work's comparison-based reward and PPO procedure across instruction tasks.
+LSTM_1997,AWD_LSTM_2017,派生,標準LSTMを枠組みとし、再帰重みドロップアウトなどを加えて言語モデリングに使用。,W-656,2017,確定,"AWD-LSTM retained LSTM recurrence and regularized it, including dropout on recurrent weights."
+AWD_LSTM_2017,ULMFIT_2018,可能にした,Howard・Ruderが実験の基盤に3層のAWD-LSTMを明記。,W-656,2018,確定,Howard and Ruder explicitly used a three-layer AWD-LSTM for ULMFiT experiments.
+ULMFIT_2018,BERT_2018,影響,BERT論文は教師なし事前学習後にタスク別微調整する先行手法としてHoward・Ruderを挙げた。同一構造ではない。,W-656,2018,確定,"BERT cited Howard and Ruder as a precedent for language-model pretraining and downstream fine-tuning, not as the same architecture."
+STIENNON_SUMMARY_2020,RLHF,系譜,人間のフィードバックから要約モデルを学習し、RLHF の言語モデルへの適用を形づくった研究の一つ（InstructGPT が出典として Ziegler らと並べて挙げる）。,W-656,2020,確定,Trained summarization models from human feedback; one of the works that shaped RLHF for language models (cited alongside Ziegler et al. by InstructGPT).
+ALEC_RADFORD,GPT_2018,確立,初代GPTの生成的事前学習を報告した論文の筆頭著者。単独発明の主張ではない。,W-657,2018,確定,"First author of the original GPT paper, alongside three coauthors."
+ALEC_RADFORD,CLIP_2021,確立,画像・テキスト対照学習モデルCLIPを提案・評価した論文の筆頭著者。,W-657,2021,確定,First author of the paper introducing and evaluating CLIP.
+VIT,CLIP_2021,影響,CLIPが試した画像エンコーダーの一系統にViTを採用。全構成がViTという意味ではない。,W-657,2021,確定,One family of CLIP image encoders uses the Vision Transformer; others use ResNets.
+ALEC_RADFORD,WHISPER_2022,確立,Whisperの大規模弱教師あり音声学習を報告した論文の筆頭著者。,W-657,2022,確定,First author of the Whisper paper on large-scale weak supervision for speech.
+TRANSFORMER_2017,WHISPER_2022,系譜,Whisperは音声特徴を符号化し文字列を生成するencoder-decoder Transformerを採用。,W-657,2022,確定,Whisper uses an encoder-decoder Transformer to map audio features to token sequences.
+CLIP_2021,DALLE2_2022,可能にした,unCLIPはCLIPの画像埋め込みを予測対象とし、画像生成器の条件として用いた。,W-657,2022,確定,unCLIP predicts CLIP image embeddings and conditions its image decoder on them.
+PERCEIVER_2021,FLAMINGO_2022,影響,FlamingoのPerceiver Resamplerは学習可能な潜在クエリで可変長の視覚特徴を一定数に圧縮する。,W-657,2022,確定,Flamingo adapts Perceiver-style latent queries to resample visual features to a fixed length.
+DEEPMIND,FLAMINGO_2022,確立,DeepMindの開発チームがFlamingoを設計し、画像・動画と文章を使う少数例学習を報告した。,W-657,2022,確定,DeepMind's team introduced Flamingo and reported few-shot visual-language experiments.
+BERT_2018,DPR_2020,可能にした,DPRは質問用・文書用の二つの独立したエンコーダーを事前学習済みBERTで初期化した。,W-657,2020,確定,DPR initializes its separate question and passage encoders from pretrained BERT.
+TRANSFORMER_2017,BART_2019,系譜,BARTのノイズ除去学習の土台は標準的な系列変換Transformer。,W-657,2019,確定,BART uses a standard sequence-to-sequence Transformer for its denoising objective.
+DPR_2020,RAG_2020,可能にした,RAG原論文§2.2でDPRの二塔型検索器と学習済みパラメータを利用した。,W-657,2020,確定,RAG §2.2 uses DPR's dual-encoder retriever and pretrained parameters.
+BART_2019,RAG_2020,可能にした,RAG原論文§2.3の生成器はBART-largeで、質問と検索文書を結合して入力した。,W-657,2020,確定,RAG §2.3 feeds the concatenated input and retrieved passage to BART-large.
+BERT_2018,BLIP_2022,影響,BLIPの単一モダリティ文章エンコーダーはBERTの構造を採用。,W-657,2022,確定,BLIP uses a BERT-style unimodal text encoder.
+BLIP_2022,BLIP2_2023,派生,BLIP-2はBLIPのCapFiltを採用し、BLIP-largeで学習用の合成キャプションを生成した。,W-657,2023,確定,BLIP-2 reuses BLIP's CapFilt method and BLIP-large to synthesize captions.
+CLIP_2021,BLIP2_2023,可能にした,BLIP-2はCLIP ViT-L/14による画像・文章類似度で複数のキャプション候補を順位付けした。,W-657,2023,確定,BLIP-2 ranks candidate training captions by image-text similarity from CLIP ViT-L/14.
+CLIP_2021,LLAVA_2023,可能にした,初代LLaVAはCLIP ViT-L/14の視覚特徴を射影して言語モデルへ入力した。,W-657,2023,確定,The original LLaVA projects features from a CLIP ViT-L/14 vision encoder into its language model.
+OPENAI,GPT4_MODEL_2023,確立,OpenAIがGPT-4を2023年に公開し、同年の技術報告で評価と限界を示した。,W-657,2023,確定,OpenAI introduced GPT-4 in 2023 and reported evaluations and limitations.
+TRANSFORMER_2017,LLAMA_2023,系譜,初代LLaMAはTransformerを基礎に正規化・活性化・位置表現を変更した。,W-657,2023,確定,"LLaMA adapts the Transformer with different normalization, activation and positional encoding."
+LLAMA_2023,LLAMA2_2023,系譜,著者は初代の設計と学習設定の多くを継ぎ、学習データと文脈長などを変更。重みの継承を意味しない。,W-657,2023,確定,Llama 2 retains much of LLaMA's architecture and training recipe while changing data and context length; no weight inheritance is asserted.
+TRANSFORMER_2017,LORA_2021,影響,LoRA原論文は、固定したTransformerの層に学習可能な低ランク更新を導入した。,W-657,2021,確定,The LoRA paper formulates trainable low-rank updates for frozen Transformer layers.
+LORA_2021,QLORA_2023,派生,QLoRAはLoRAの低ランク更新に固定4ビット基盤モデルを組み合わせた。,W-657,2023,確定,QLoRA extends LoRA with a frozen four-bit base model.
+LLAMA_2023,QLORA_2023,可能にした,QLoRA原論文は初代LLaMA系列を実験の基盤に使用。LLaMAにしか適用できるという意味ではない。,W-657,2023,確定,The QLoRA paper tunes LLaMA base models in its experiments; the method is not LLaMA-specific.
+VIT,MAE_VISION_2021,影響,視覚MAEはViTエンコーダーで見えているパッチのみを処理した。,W-657,2021,確定,The visual MAE uses a ViT encoder operating only on visible patches.
+VIT,VITDET_2022,派生,ViTDetは通常の非階層型ViTを物体検出のバックボーンに転用した。,W-657,2022,確定,ViTDet adapts a plain non-hierarchical ViT backbone to object detection.
+MAE_VISION_2021,SAM_2023,可能にした,SAMの画像エンコーダーはMAE事前学習済みのViTを採用。,W-657,2023,確定,SAM uses an image encoder pretrained as a masked autoencoder.
+VITDET_2022,SAM_2023,影響,SAM補遺§AはViTDetに従い窓内注意と等間隔の大域注意で画像を高解像度のまま処理した。,W-657,2023,確定,SAM Appendix A follows ViTDet's windowed attention with evenly spaced global blocks for high-resolution inputs.
+GPT4_MODEL_2023,LLAVA_2023,可能にした,初代LLaVAの訓練例を作るため、画像説明と物体座標をテキストでGPT-4に入力した。GPT-4を初代LLaVAの視覚部品とするものではない。,W-657,2023,確定,"Original LLaVA used text-only GPT-4 to synthesize training examples from captions and boxes, not as its visual encoder."
+YANG_SONG,SCORE_MATCHING_2019,確立,「Generative Modeling by Estimating Gradients of the Data Distribution」（2019年）の筆頭著者,W-658,2019,確定,First author of 'Generative Modeling by Estimating Gradients of the Data Distribution' (2019)
+YANG_SONG,SCORE_SDE_2020,確立,「Score-Based Generative Modeling through SDEs」（2020年）の筆頭著者,W-658,2020,確定,First author of 'Score-Based Generative Modeling through SDEs' (2020)
+SCORE_MATCHING_2019,SCORE_SDE_2020,系譜,ノイズ段階を有限個から連続へ広げ、NCSN を分散発散型 SDE の離散化として位置づけた,W-658,2020,確定,"It extended finite noise levels to a continuum, recasting NCSN as a discretized variance-exploding SDE"
+SCORE_MATCHING_2019,DDPM,影響,特定のパラメータ化では、DDPMの訓練は多段ノイズの denoising score matching に対応し、サンプリングは annealed Langevin dynamics に対応する（DDPM論文が Song と Ermon を引用）。,W-658,2020,確定,"DDPM shows its noise-prediction objective is equivalent to multi-scale denoising score matching with Langevin dynamics, citing Song and Ermon"
+DDPM,SCORE_SDE_2020,系譜,DDPM を分散保存型 SDE の離散化として同じ枠組みに含めた,W-658,2020,確定,It included DDPM in the same framework as a discretized variance-preserving SDE
+JONATHAN_HO,DDPM,確立,「Denoising Diffusion Probabilistic Models」（2020年）の筆頭著者,W-658,2020,確定,First author of 'Denoising Diffusion Probabilistic Models' (2020)
+JONATHAN_HO,CFG_2021,確立,「Classifier-Free Diffusion Guidance」の筆頭著者,W-658,2021,確定,First author of 'Classifier-Free Diffusion Guidance'
+DDPM,GUIDED_DIFFUSION_2021,派生,DDPM 系の拡散モデルの網構造を改良し、分類器の勾配による誘導を加えた,W-658,2021,確定,It improved the architecture of DDPM-style diffusion models and added guidance from a classifier's gradient
+GUIDED_DIFFUSION_2021,CFG_2021,系譜,分類器誘導から別の分類器を取り除き、条件つきと条件なしの予測の混合で、別分類器なしに類似の品質・多様性のトレードオフを得た。,W-658,2021,確定,"It removed the separate classifier from classifier guidance, achieving the effect by mixing conditional and unconditional predictions"
+GAN_PAPER,PROGAN_2017,派生,GAN の生成器と識別器を低解像度から段階的に成長させる学習法,W-658,2017,確定,A training method that grows the GAN generator and discriminator progressively from low resolution
+PROGAN_2017,STYLEGAN_2018,系譜,StyleGAN は ProGAN を基準の構成として、生成器だけをスタイル注入型に作り替えた,W-658,2018,確定,StyleGAN took ProGAN as its baseline and redesigned only the generator around style injection
+KARRAS,PROGAN_2017,確立,「Progressive Growing of GANs」（2017年）の筆頭著者,W-658,2017,確定,First author of 'Progressive Growing of GANs' (2017)
+KARRAS,STYLEGAN_2018,確立,「A Style-Based Generator Architecture for GANs」（2018年）の筆頭著者,W-658,2018,確定,First author of 'A Style-Based Generator Architecture for GANs' (2018)
+NVIDIA,STYLEGAN_2018,確立,著者3名とも NVIDIA の所属で、実装も NVIDIA から公開された,W-658,2018,確定,"All three authors were at NVIDIA, which also released the implementation"
+BENGIO,NICE_2014,確立,NICE（2014年）の最終著者（筆頭のディンの指導教員）,W-658,2014,確定,"Last author of NICE (2014), supervisor of first author Dinh"
+NICE_2014,REALNVP_2016,系譜,同じ筆頭著者が NICE の加法結合層を、尺度も変えるアフィン結合層へ広げた,W-658,2016,確定,The same first author extended NICE's additive coupling layers to affine coupling layers that also scale
+REALNVP_2016,GLOW_2018,系譜,Real NVP の構成に可逆な 1×1 畳み込みと活性化正規化を加えた,W-658,2018,確定,It added invertible 1x1 convolutions and activation normalization to the Real NVP design
+KINGMA,VAE_PAPER,確立,「Auto-Encoding Variational Bayes」（2013年）の筆頭著者,W-658,2013,確定,First author of 'Auto-Encoding Variational Bayes' (2013)
+KINGMA,GLOW_2018,確立,「Glow」（2018年）の筆頭著者,W-658,2018,確定,First author of 'Glow' (2018)
+VAN_DEN_OORD,PIXELRNN_2016,確立,「Pixel Recurrent Neural Networks」（2016年）の筆頭著者,W-658,2016,確定,First author of 'Pixel Recurrent Neural Networks' (2016)
+VAN_DEN_OORD,WAVENET_2016,確立,「WaveNet」（2016年）の筆頭著者,W-658,2016,確定,First author of 'WaveNet' (2016)
+VAN_DEN_OORD,VQVAE_2017,確立,「Neural Discrete Representation Learning」（2017年）の筆頭著者,W-658,2017,確定,First author of 'Neural Discrete Representation Learning' (2017)
+PIXELRNN_2016,WAVENET_2016,派生,PixelCNN の因果畳み込みによる自己回帰の構成を、拡張（dilated）畳み込みで音声波形に移した,W-658,2016,確定,It carried PixelCNN's causal-convolution autoregressive design over to raw audio with dilated convolutions
+PIXELRNN_2016,VQVAE_2017,可能にした,離散の潜在符号の上の事前分布を PixelCNN で学習して画像を生成した,W-658,2017,確定,It generated images by learning the prior over discrete latent codes with a PixelCNN
+VAE_PAPER,VQVAE_2017,派生,VAE の連続な潜在変数を、学習される符号帳による離散の潜在変数に置き換えた,W-658,2017,確定,It replaced the VAE's continuous latents with discrete latents from a learned codebook
+DEEPMIND,WAVENET_2016,確立,van den Oord ら（DeepMind）「WaveNet: A Generative Model for Raw Audio」（2016年）,W-658,2016,確定,"van den Oord et al. (DeepMind), 'WaveNet: A Generative Model for Raw Audio' (2016)"
+VQVAE_2017,DALLE_2021,影響,画像を離散の符号に圧縮する離散 VAE（dVAE）を使い、その符号を Transformer で生成した,W-658,2021,確定,It compressed images into discrete codes with a discrete VAE (dVAE) and generated those codes with a Transformer
+TRANSFORMER_2017,DALLE_2021,可能にした,文章と画像の符号を一続きにした列を、自己回帰の Transformer で生成した,W-658,2021,確定,It generated the joint sequence of text and image tokens with an autoregressive Transformer
+OPENAI,DALLE_2021,確立,Ramesh ら（OpenAI）「Zero-Shot Text-to-Image Generation」（2021年）,W-658,2021,確定,"Ramesh et al. (OpenAI), 'Zero-Shot Text-to-Image Generation' (2021)"
+OPENAI,CLIP_2021,確立,Radford ら（OpenAI）「Learning Transferable Visual Models From Natural Language Supervision」（2021年）,W-658,2021,確定,"Radford et al. (OpenAI), 'Learning Transferable Visual Models From Natural Language Supervision' (2021)"
+DALLE_2021,DALLE2_2022,系譜,公式に初代の後継とされる文章→画像モデル。画像の復号は拡散モデルへ移し、事前分布（prior）には自己回帰と拡散の両案を比較した。,W-658,2022,確定,"A successor text-to-image model by the same first author, moving generation from autoregression to diffusion"
+CFG_2021,DALLE2_2022,可能にした,復号器と事前分布の学習で条件をランダムに落とし、分類器なし誘導を使った,W-658,2022,確定,It randomly dropped conditioning during training and used classifier-free guidance
+CFG_2021,IMAGEN_2022,可能にした,すべての段の拡散モデルで分類器なし誘導を使い、強い誘導の重みに合わせて動的しきい値を導入した,W-658,2022,確定,It used classifier-free guidance in every diffusion stage and introduced dynamic thresholding for large guidance weights
+GOOGLE_BRAIN,IMAGEN_2022,確立,"Saharia ら（Google Research, Brain Team）「Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding」（2022年）",W-658,2022,確定,"Saharia et al. (Google Research, Brain Team), 'Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding' (2022)"
+LATENT_DIFFUSION,STABLE_DIFFUSION_2022,派生,潜在拡散モデルを大規模な画像と文章の組で学習し、重みを公開した,W-658,2022,確定,It trained the latent diffusion model on large image-text data and released the weights
+CLIP_2021,STABLE_DIFFUSION_2022,可能にした,文章の条件付けに、固定した CLIP ViT-L/14 の文章エンコーダーを使った（v1 系）,W-658,2022,確定,It used a frozen CLIP ViT-L/14 text encoder for text conditioning (v1 series)
+BARTO,SUTTON,師弟,マサチューセッツ大学アマースト校でサットンの博士課程を指導した（学位は1984年）,W-659,1984,確定,Supervised Sutton's PhD at the University of Massachusetts Amherst (degree 1984)
+BARTO,ACTOR_CRITIC_1983,確立,「Neuronlike adaptive elements that can solve difficult learning control problems」（1983年）の筆頭著者,W-659,1983,確定,First author of 'Neuronlike adaptive elements that can solve difficult learning control problems' (1983)
+ACTOR_CRITIC_1983,TD_LEARNING,影響,クリティック（適応評価要素）が予測の差で学ぶ仕組みが、1988年の TD 学習の定式化の前身になった,W-659,1988,確定,"Its critic (adaptive critic element), learning from differences in predictions, was a forerunner of the 1988 formulation of TD learning"
+BARTO,RL_TEXTBOOK_1998,確立,『Reinforcement Learning: An Introduction』（1998年）の共著者,W-659,1998,確定,Co-author of 'Reinforcement Learning: An Introduction' (1998)
+SUTTON,RL_TEXTBOOK_1998,確立,『Reinforcement Learning: An Introduction』（1998年）の筆頭著者,W-659,1998,確定,First author of 'Reinforcement Learning: An Introduction' (1998)
+SUTTON,DYNA_1990,確立,"「Integrated architectures for learning, planning, and reacting…」（1990年）で Dyna を提案",W-659,1990,確定,"Proposed Dyna in 'Integrated architectures for learning, planning, and reacting…' (1990)"
+DYNA_1990,DREAMER_2019,影響,学習した環境モデルで生成した経験から行動を学ぶ Dyna 型の考えを、潜在空間での想像に移した。Dreamer原論文の参考文献にも明示的に引用されている。,W-659,2019,確定,It moved the Dyna idea of learning behaviour from model-generated experience into imagination in a latent space
+WORLD_MODELS_2018,DREAMER_2019,影響,学習した世界モデルの中で方策を鍛えるという World Models の考えを、価値の学習と勾配による方策学習に広げた,W-659,2019,確定,It extended the World Models idea of training a policy inside a learned world model to value learning and gradient-based policy learning
+MNIH,DQN,確立,「Playing Atari with Deep Reinforcement Learning」（2013年）の筆頭著者,W-659,2013,確定,First author of 'Playing Atari with Deep Reinforcement Learning' (2013)
+MNIH,A3C_2016,確立,「Asynchronous Methods for Deep Reinforcement Learning」（2016年）の筆頭著者,W-659,2016,確定,First author of 'Asynchronous Methods for Deep Reinforcement Learning' (2016)
+ACTOR_CRITIC_1983,A3C_2016,系譜,アドバンテージを使うアクター・クリティックを、非同期の並列学習で深層網に載せた,W-659,2016,確定,It put an advantage actor-critic on deep networks with asynchronous parallel learners
+DEEPMIND,A3C_2016,確立,Mnih ら（DeepMind）の論文（2016年）,W-659,2016,確定,"Mnih et al. (DeepMind), 2016"
+POLICY_GRADIENT,DPG_2014,系譜,方策勾配定理を決定的な方策の場合に拡張した,W-659,2014,確定,It extended the policy gradient theorem to deterministic policies
+SILVER,DPG_2014,確立,「Deterministic Policy Gradient Algorithms」（2014年）の筆頭著者,W-659,2014,確定,First author of 'Deterministic Policy Gradient Algorithms' (2014)
+DPG_2014,DDPG_2015,派生,DPG のアクター・クリティックを深層網で近似した,W-659,2015,確定,It approximated the DPG actor-critic with deep networks
+DQN,DDPG_2015,影響,DQN の経験再生と目標ネットワークを取り入れて学習を安定させた,W-659,2015,確定,It adopted DQN's experience replay and target networks to stabilize learning
+ACTOR_CRITIC_1983,SAC_2018,系譜,最大エントロピーの目的のもとで、方策オフのアクター・クリティックとして定式化した,W-659,2018,確定,It formulated an off-policy actor-critic under a maximum-entropy objective
+DDPG_2015,SAC_2018,影響,DDPG の不安定さと超パラメータへの敏感さを課題として挙げ、比較の基準にした,W-659,2018,確定,It named DDPG's brittleness and hyperparameter sensitivity as the problem to solve and used it as a baseline
+DQN,DOUBLE_DQN_2015,派生,Double Q 学習の考えを DQN に入れ、価値の過大評価を抑えた,W-659,2015,確定,It brought Double Q-learning into DQN to curb value overestimation
+DQN,DUELING_DQN_2015,派生,DQN の網を、状態価値と優位性の2つの流れに分けた,W-659,2015,確定,It split the DQN network into state-value and advantage streams
+DQN,PRIORITIZED_REPLAY_2015,派生,DQN の一様な経験再生を、TD 誤差に応じた優先度つきの再生に変えた,W-659,2015,確定,It replaced DQN's uniform experience replay with replay prioritized by TD error
+DOUBLE_DQN_2015,RAINBOW_2017,可能にした,Rainbow が統合した6つの改良の1つ,W-659,2017,確定,One of the six improvements Rainbow combined
+DUELING_DQN_2015,RAINBOW_2017,可能にした,Rainbow が統合した6つの改良の1つ,W-659,2017,確定,One of the six improvements Rainbow combined
+PRIORITIZED_REPLAY_2015,RAINBOW_2017,可能にした,Rainbow が統合した6つの改良の1つ,W-659,2017,確定,One of the six improvements Rainbow combined
+ALE_2012,DQN,可能にした,DQN はアーケード学習環境のアタリのゲームで評価された,W-659,2013,確定,DQN was evaluated on Atari games in the Arcade Learning Environment
+ALPHAGO_ZERO,ALPHAZERO_2017,派生,AlphaGo Zero の自己対局と探索の方法を、囲碁に固有の工夫を除いてチェスと将棋へ一般化した,W-659,2017,確定,"It generalized AlphaGo Zero's self-play and search to chess and shogi, removing Go-specific details"
+SILVER,ALPHAZERO_2017,確立,「Mastering Chess and Shogi by Self-Play…」（2017年）の筆頭著者,W-659,2017,確定,First author of 'Mastering Chess and Shogi by Self-Play…' (2017)
+ALPHAZERO_2017,MUZERO_2019,系譜,AlphaZero の木探索を、ルールの代わりに学習したモデルの上で行うようにした,W-659,2019,確定,It ran AlphaZero's tree search over a learned model instead of the rules
+DEEPMIND,MUZERO_2019,確立,Schrittwieser ら（DeepMind）の論文（2019年）,W-659,2019,確定,"Schrittwieser et al. (DeepMind), 2019"
+POLICY_GRADIENT,GAE_2015,系譜,方策勾配の推定に使うアドバンテージを、TD 誤差の指数加重和として推定した,W-659,2015,確定,It estimated the advantage used in policy gradients as an exponentially weighted sum of TD errors
+GAE_2015,PPO,可能にした,PPO のアドバンテージ推定に、切り詰めた GAE を使った,W-659,2017,確定,PPO used a truncated version of GAE for advantage estimation
+SCHULMAN,TRPO,確立,「Trust Region Policy Optimization」（2015年）の筆頭著者,W-659,2015,確定,First author of 'Trust Region Policy Optimization' (2015)
+SCHULMAN,GAE_2015,確立,GAE の論文（2015年）の筆頭著者,W-659,2015,確定,First author of the GAE paper (2015)
+SCHULMAN,PPO,確立,「Proximal Policy Optimization Algorithms」（2017年）の筆頭著者,W-659,2017,確定,First author of 'Proximal Policy Optimization Algorithms' (2017)
+MCCULLOCH_PITTS,DARTMOUTH_1956,影響,ダートマス提案書（1955年8月31日付）の研究課題3「Neuron Nets」が、先行研究としてPitts and McCullochを名指しした。,W-667,1955,確定,"The Dartmouth proposal of 31 August 1955 named Pitts and McCulloch under its ""Neuron Nets"" topic."
+MCCARTHY,DARTMOUTH_1956,確立,McCarthyは提案書の筆頭提案者（ほかMinsky・Rochester・Shannon）。,W-667,1955,確定,"McCarthy was the first-listed proposer, with Minsky, Rochester and Shannon."
+MINSKY,DARTMOUTH_1956,確立,Minskyは提案書の4人の提案者の一人で、神経網の学習機械の製作を経歴に記載。,W-667,1955,確定,Minsky was one of the four proposers; his statement cites his nerve-net learning machine.
+MINSKY,PERCEPTRON_LIMITS,確立,MinskyはPapertと『Perceptrons』（MIT Press、1969年）を著した。,W-667,1969,確定,"Minsky coauthored Perceptrons (MIT Press, 1969) with Papert."
+MCCARTHY,LISP_1960,確立,McCarthyがCACM 1960年4月の論文でLISPを発表。,W-667,1960,確定,McCarthy presented LISP in the April 1960 CACM paper.
+LISP_1960,SYMBOLIC_AI,影響,LISPは形式化した宣言文・命令文から演繹するAdvice Takerのために設計され、証明の検査・生成や形式微分を用途に挙げた。,W-667,1960,確定,"LISP was designed for the Advice Taker's deductions and listed proof checking, proof generation and formal differentiation as uses."
+SAMUEL_CHECKERS_1959,TD_LEARNING,影響,Sutton (1988) はTD法の最も早い既知の使用としてSamuel (1959) のチェッカープログラムを挙げ、§6.1で論じた。,W-667,1988,確定,Sutton (1988) named Samuel's 1959 checkers program as the earliest known use of a TD method.
+BREIMAN,CART_1984,確立,BreimanはFriedman・Olshen・Stoneと『Classification and Regression Trees』（1984年）を著した。,W-667,1984,確定,Breiman coauthored Classification and Regression Trees (1984).
+BREIMAN,BAGGING_1994,確立,Breimanが技術報告No.421（1994年9月）でバギングを提案。,W-667,1994,確定,Breiman proposed bagging in Technical Report 421 (September 1994).
+BREIMAN,RANDOM_FOREST_2001,確立,BreimanがRandom Forests（2001年）を単著で発表。,W-667,2001,確定,Breiman was the sole author of Random Forests (2001).
+CART_1984,RANDOM_FOREST_2001,可能にした,Forest-RIは各ノードで変数を無作為に選び、木をCARTの方法で最大まで育てて剪定しない。,W-667,2001,確定,Forest-RI grows each tree to maximum size with CART methodology after random feature selection.
+BAGGING_1994,RANDOM_FOREST_2001,派生,木のアンサンブルの先行例にバギングを挙げ、実験ではバギングと無作為な特徴選択を併用した。,W-667,2001,確定,Random forests cited bagging as an earlier tree ensemble and used it together with random feature selection.
+ADABOOST_1995,RANDOM_FOREST_2001,影響,誤り率の比較基準にAdaBoostを置き、§7で「AdaBoostはランダムフォレストである」との予想を検討した。,W-667,2001,確定,Random forests benchmarked against AdaBoost and conjectured that AdaBoost behaves as a random forest.
+ADABOOST_1995,GRADIENT_BOOSTING_2001,影響,Friedman (2001) の要旨が、勾配ブースティングとFreund・Schapireのブースティング法との関係を論じると明記。,W-667,2001,確定,Friedman's abstract discusses connections between gradient boosting and the boosting methods of Freund and Schapire.
+ADABOOST_1995,BOOSTING_MARGIN_1998,系譜,Freund・Schapireを含む著者が、ブースティングの汎化を訓練事例のマージン分布で説明した。,W-667,1998,確定,Authors including Freund and Schapire explained boosting's generalization through training-margin distributions.
+SVM_1995,BOOSTING_MARGIN_1998,影響,要旨が「Vapnikのサポートベクター分類器の解析の技法を投票法に適用」と述べ、本文はCortes & Vapnik (1995) を引いて§6で最大マージン分類器と比較した。,W-667,1998,確定,The paper applied techniques from the analysis of Vapnik's support vector classifiers and compared boosting with maximal-margin classifiers.
+TRANSFORMER_2017,VIT,派生,Transformer のエンコーダを画像パッチの列に適用し、畳み込みを使わずに画像分類を行った。,,2020,確定,"Applied the Transformer encoder to sequences of image patches, classifying images without convolutions."
+TRANSFORMER_2017,LATENT_DIFFUSION,可能にした,潜在拡散モデルはテキストエンコーダと交差注意で文章の条件付けを行い、Transformer 系の表現を拡散生成に組み込んだ。,,2021,確定,"Latent diffusion conditions on text through a text encoder and cross-attention, bringing Transformer-style representations into diffusion generation."
+PPO,RLHF,可能にした,RLHF の方策最適化には PPO が標準的に用いられる（Christiano ら 2017 以来）。,,2017,確定,"PPO is the standard policy optimizer in RLHF, since Christiano et al. (2017)."
+PPO,INSTRUCTGPT_2022,可能にした,InstructGPT は RLHF 段階の方策最適化に PPO を用いた。,,2022,確定,InstructGPT used PPO for policy optimization in its RLHF stage.
+BACKPROP_1986,GAN_PAPER,可能にした,GAN の生成器と識別器はいずれも誤差逆伝播法によって学習される。,,2014,確定,Both the generator and the discriminator of a GAN are trained by backpropagation.
+BACKPROP_1986,DQN,可能にした,DQN の Q ネットワークは誤差逆伝播法によって学習される。,,2013,確定,The Q-network in DQN is trained by backpropagation.
