@@ -65,15 +65,13 @@ export const STORIES = [
     text: [
       'チューリングが、機械の知能を人との対話で測る模倣ゲームを提案した。',
       'ELIZA は単純な応答で人の心を映し、利用者が機械に感情移入する姿を初めて見せた。',
-      'ChatGPT で対話するAIは社会の日常に入り、人はAIに話しかけることに慣れていった。',
-      'エージェントは開発者の仕事相手になり、やがて個人の暮らしに常駐し始めた。',
+      'ChatGPT で対話するAIは社会の日常に入り、エージェントは開発者の仕事相手になり、やがて個人の暮らしに常駐し始めた。',
     ],
     text_en: [
       'Turing proposed the imitation game: judging machine intelligence through conversation with people.',
       'ELIZA, with only simple responses, mirrored people back to themselves and first showed users forming attachments to a machine.',
-      'With ChatGPT, conversational AI entered everyday society, and people grew used to talking with AI.',
-      'Agents became partners in developers\' work, and then began living alongside ordinary people.',
+      'With ChatGPT, conversational AI entered everyday society; agents then became partners in developers\' work, and began living alongside ordinary people.',
     ],
-    focus: [[0], [1], [2], [3]],
+    focus: [[0], [1], [2], [2]],
   },
 ];
