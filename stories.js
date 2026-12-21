@@ -56,4 +56,24 @@ export const STORIES = [
     ],
     focus: [[0], [1], [2]],
   },
+  {
+    id: 'S4',
+    title: '人とAIの距離',
+    title_en: 'The closing distance between people and AI',
+    nodeIds: ['TURING_TEST_1950', 'ELIZA_1966', 'CHATGPT_2022', 'CLAUDE_CODE_2025', 'MUSE_2026'],
+    edgeTypes: ['影響', '影響', '影響', '影響'],
+    text: [
+      'チューリングが、機械の知能を人との対話で測る模倣ゲームを提案した。',
+      'ELIZA は単純な応答で人の心を映し、利用者が機械に感情移入する姿を初めて見せた。',
+      'ChatGPT で対話するAIは社会の日常に入り、人はAIに話しかけることに慣れていった。',
+      'エージェントは開発者の仕事相手になり、やがて個人の暮らしに常駐し始めた。',
+    ],
+    text_en: [
+      'Turing proposed the imitation game: judging machine intelligence through conversation with people.',
+      'ELIZA, with only simple responses, mirrored people back to themselves and first showed users forming attachments to a machine.',
+      'With ChatGPT, conversational AI entered everyday society, and people grew used to talking with AI.',
+      'Agents became partners in developers\' work, and then began living alongside ordinary people.',
+    ],
+    focus: [[0], [1], [2], [3]],
+  },
 ];
