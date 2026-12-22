@@ -11,6 +11,16 @@ export const CROSS_MAP_NAMES = {
   'number-law-map': { ja: '数と法則の関連地図', en: 'Map of Numbers and Laws' },
   'philosophy-map': { ja: '思想と哲学の関連地図', en: 'Map of Philosophy' },
 };
+
+// ノード種別ごとの形状（map-engine Issue #27）: 人物=球、論文・モデル（発表された成果物）=板、概念・手法=八面体、組織（集団）=リング
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'People' },
+  '論文': { shape: 'plate', ja: '論文', en: 'Papers' },
+  'モデル': { shape: 'plate', ja: 'モデル', en: 'Models' },
+  '概念・手法': { shape: 'octahedron', ja: '概念・手法', en: 'Concepts & Methods' },
+  '組織': { shape: 'ring', ja: '組織', en: 'Organizations' },
+};
+export const NODE_TYPE_OF = node => node.field || null;
 export const EDGE_DEFAULT = '系譜'; // 未知の種別の既定線種
 export const EDGE_DIMMED = '影響'; // ガイド表示で文字色を落とす種別
 
